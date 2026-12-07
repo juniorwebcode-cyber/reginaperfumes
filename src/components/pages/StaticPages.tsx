@@ -10,7 +10,7 @@ export function AboutView() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div className="lg:col-span-6 space-y-5">
           <p className="text-xs tracking-[0.2em] uppercase text-[#9E7830] font-semibold">
-            A Maison Regina Perfumes
+            A Maison Regina Profumi
           </p>
           <h1 className="font-serif text-4xl md:text-5xl text-[#181512]">
             Alta Perfumaria com Alma Artesanal
@@ -36,7 +36,7 @@ export function AboutView() {
         <div className="lg:col-span-6 rounded-3xl border border-[#EAE3D5] overflow-hidden shadow-[0_14px_40px_rgba(24,21,18,0.05)]">
           <img
             src={GENERATED_MEDIA.editorialCraft}
-            alt="Atelier Regina Perfumes"
+            alt="Atelier Regina Profumi"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover"
           />
@@ -95,7 +95,7 @@ export function ContactView() {
           Concierge & Atendimento
         </p>
         <h1 className="font-serif text-3xl md:text-5xl text-[#181512]">
-          Fale com a Regina Perfumes
+          Fale com a Regina Profumi
         </h1>
       </div>
 
@@ -190,7 +190,7 @@ export function PolicyView() {
             1. Proteção de Dados e Privacidade
           </h2>
           <p>
-            As informações fornecidas no momento da finalização do pedido (nome completo, telefone/WhatsApp e endereço de entrega) são utilizadas exclusivamente para o processamento, envio e acompanhamento da sua compra na Regina Perfumes. Não compartilhamos ou comercializamos dados de clientes com terceiros.
+            As informações fornecidas no momento da finalização do pedido (nome completo, telefone/WhatsApp e endereço de entrega) são utilizadas exclusivamente para o processamento, envio e acompanhamento da sua compra na Regina Profumi. Não compartilhamos ou comercializamos dados de clientes com terceiros.
           </p>
         </section>
 

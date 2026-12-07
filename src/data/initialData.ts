@@ -1,7 +1,6 @@
 import type { Coupon, Order, Product, SiteSettings } from '../types/index.ts';
 
-export const OFFICIAL_LOGO_URL =
-  'https://i.postimg.cc/1RbPFDBt/Logo-Luxuoso-Regina-Perfumes.png';
+export const OFFICIAL_LOGO_URL = '/logo-regina-profumi.png';
 
 export const OFFICIAL_BOTTLE_30ML_URL =
   'https://i.postimg.cc/bNMGsGD1/Frasco-de-Perfume-Transparente-com-Detalhes-Dourados.png';
@@ -21,21 +20,21 @@ export const GENERATED_MEDIA = {
 };
 
 export const INITIAL_SETTINGS: SiteSettings = {
-  brandTitle: 'Regina Perfumes',
+  brandTitle: 'Regina Profumi',
   heroTitle: 'A Arte da Alta Perfumaria em Cada Gota',
   heroSubtitle:
     'Criações olfativas de extração nobre, alta fixação e acabamento artesanal em cristal e ouro champagne.',
   whatsappNumber: '556599724951',
   whatsappMessageTemplate:
-    'Olá, *Regina Perfumes*! Gostaria de finalizar meu pedido exclusivo:',
+    'Olá, *Regina Profumi*! Gostaria de finalizar meu pedido exclusivo:',
   logoUrl: OFFICIAL_LOGO_URL,
   heroBannerUrl: GENERATED_MEDIA.heroAtelier,
   bottle30mlUrl: OFFICIAL_BOTTLE_30ML_URL,
   bottle50mlUrl: OFFICIAL_BOTTLE_50ML_URL,
   bottle100mlUrl: OFFICIAL_BOTTLE_100ML_URL,
-  instagramUrl: 'https://instagram.com/reginaperfumes',
-  facebookUrl: 'https://facebook.com/reginaperfumes',
-  tiktokUrl: 'https://tiktok.com/@reginaperfumes',
+  instagramUrl: 'https://instagram.com/reginaprofumi',
+  facebookUrl: 'https://facebook.com/reginaprofumi',
+  tiktokUrl: 'https://tiktok.com/@reginaprofumi',
   accentColor: '#9E7830',
 };
 

@@ -86,6 +86,37 @@ function readStore(): StoreData {
     if (!mergedSettings.whatsappNumber || mergedSettings.whatsappNumber === '5511999999999') {
       mergedSettings.whatsappNumber = INITIAL_SETTINGS.whatsappNumber;
     }
+    if (mergedSettings.brandTitle === 'Regina Perfumes') {
+      mergedSettings.brandTitle = INITIAL_SETTINGS.brandTitle;
+    }
+    if (
+      !mergedSettings.logoUrl ||
+      mergedSettings.logoUrl.includes('Logo-Luxuoso-Regina-Perfumes.png')
+    ) {
+      mergedSettings.logoUrl = INITIAL_SETTINGS.logoUrl;
+    }
+    if (mergedSettings.whatsappMessageTemplate?.includes('Regina Perfumes')) {
+      mergedSettings.whatsappMessageTemplate =
+        mergedSettings.whatsappMessageTemplate.replace(/Regina Perfumes/g, 'Regina Profumi');
+    }
+    if (mergedSettings.instagramUrl?.includes('reginaperfumes')) {
+      mergedSettings.instagramUrl = mergedSettings.instagramUrl.replace(
+        /reginaperfumes/g,
+        'reginaprofumi'
+      );
+    }
+    if (mergedSettings.facebookUrl?.includes('reginaperfumes')) {
+      mergedSettings.facebookUrl = mergedSettings.facebookUrl.replace(
+        /reginaperfumes/g,
+        'reginaprofumi'
+      );
+    }
+    if (mergedSettings.tiktokUrl?.includes('reginaperfumes')) {
+      mergedSettings.tiktokUrl = mergedSettings.tiktokUrl.replace(
+        /reginaperfumes/g,
+        'reginaprofumi'
+      );
+    }
     return {
       products: Array.isArray(parsed.products) ? parsed.products : INITIAL_PRODUCTS,
       orders: Array.isArray(parsed.orders) ? parsed.orders : INITIAL_ORDERS,

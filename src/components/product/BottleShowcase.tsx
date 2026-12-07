@@ -60,7 +60,7 @@ export function BottleShowcase({
             alt={`${productName} - Frasco ${size}`}
             referrerPolicy="no-referrer"
             onError={() => setBottleError(true)}
-            className={`${compact ? 'h-48' : 'h-72 md:h-84'} w-auto object-contain drop-shadow-[0_14px_24px_rgba(24,21,18,0.18)] transition-transform duration-500`}
+            className={`${compact ? 'h-48' : 'h-72 md:h-84'} w-auto object-contain mix-blend-multiply drop-shadow-[0_14px_24px_rgba(24,21,18,0.14)] transition-transform duration-500`}
           />
         ) : (
           <svg
@@ -104,7 +104,7 @@ export function BottleShowcase({
           {!logoError && logoUrl ? (
             <img
               src={logoUrl}
-              alt="Regina Perfumes"
+              alt="Regina Profumi"
               referrerPolicy="no-referrer"
               onError={() => setLogoError(true)}
               className={`${compact ? 'max-h-9' : 'max-h-14'} w-auto object-contain bg-transparent drop-shadow-[0_1px_2px_rgba(255,255,255,0.65)]`}

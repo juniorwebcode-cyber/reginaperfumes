@@ -24,7 +24,7 @@ async function startServer(): Promise<void> {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Regina Perfumes running on http://0.0.0.0:${PORT}`);
+    console.log(`Regina Profumi running on http://0.0.0.0:${PORT}`);
   });
 }
 

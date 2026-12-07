@@ -74,7 +74,7 @@ export function CartDrawer() {
                         src={item.bottleUrl}
                         alt={item.name}
                         referrerPolicy="no-referrer"
-                        className="h-16 w-auto object-contain"
+                        className="h-16 w-auto object-contain mix-blend-multiply"
                       />
                       <img
                         src={settings.logoUrl}

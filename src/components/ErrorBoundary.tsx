@@ -27,7 +27,7 @@ export class ErrorBoundary extends React.Component<
         <div className="min-h-screen bg-[#0B0A09] text-[#F5F0E8] flex items-center justify-center p-6">
           <div className="max-w-md w-full border border-[#D4AF37]/30 bg-[#141210] p-8 text-center">
             <h1 className="font-serif text-2xl text-[#D4AF37] mb-3">
-              Regina Perfumes
+              Regina Profumi
             </h1>
             <p className="text-sm text-[#C8BFB0] mb-6 leading-relaxed">
               Ocorreu uma instabilidade temporária ao processar os dados.

@@ -146,7 +146,7 @@ export function CheckoutModal() {
             <div className="flex items-center justify-between border-b border-[#EFEAE0] pb-4 mb-6">
               <div>
                 <p className="text-[11px] tracking-[0.2em] uppercase text-[#9E7830] font-semibold">
-                  Regina Perfumes · Concierge
+                  Regina Profumi · Concierge
                 </p>
                 <h2 className="font-serif text-2xl text-[#181512]">
                   {completedOrder ? 'Pedido Registrado' : 'Finalizar Pedido'}

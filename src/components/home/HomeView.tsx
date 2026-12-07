@@ -107,7 +107,7 @@ export function HomeView() {
           >
             <img
               src={settings.heroBannerUrl || GENERATED_MEDIA.heroAtelier}
-              alt="Regina Perfumes Atelier"
+              alt="Regina Profumi Atelier"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
             />
@@ -120,7 +120,7 @@ export function HomeView() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <p className="text-xs tracking-[0.2em] uppercase text-[#9E7830] font-semibold mb-2">
-              Curadoria da Maison
+              Seleção Exclusiva
             </p>
             <h2 className="font-serif text-3xl md:text-4xl text-[#181512]">
               Fragrâncias em Destaque
@@ -169,7 +169,7 @@ export function HomeView() {
           <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-[#EAE3D5] min-h-[340px]">
             <img
               src={GENERATED_MEDIA.editorialCraft}
-              alt="Ingredientes nobres Regina Perfumes"
+              alt="Ingredientes nobres Regina Profumi"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
             />
@@ -183,13 +183,13 @@ export function HomeView() {
               Três Volumes em Cristal e Ouro Champagne
             </h2>
             <p className="text-sm md:text-base text-[#5C544B] leading-relaxed mb-8">
-              Cada criação Regina Perfumes é envasada sob controle rigoroso de lote e maceração olfativa. Escolha o frasco de 30ml para acompanhar seus compromissos, o clássico 50ml ou o majestoso Grand Flacon de 100ml.
+              Cada criação Regina Profumi é envasada sob controle rigoroso de lote e maceração olfativa. Escolha o frasco de 30ml para acompanhar seus compromissos, o clássico 50ml ou o majestoso Grand Flacon de 100ml.
             </p>
 
             <div className="rounded-2xl overflow-hidden border border-[#EAE3D5] h-44 mb-8">
               <img
                 src={GENERATED_MEDIA.boutiqueBanner}
-                alt="Boutique Regina Perfumes"
+                alt="Boutique Regina Profumi"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />

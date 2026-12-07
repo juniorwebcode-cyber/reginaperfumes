@@ -25,7 +25,7 @@ export function buildWhatsAppMessage(
 ): string {
   const header =
     settings.whatsappMessageTemplate?.trim() ||
-    'Olá, *Regina Perfumes*! Gostaria de finalizar meu pedido exclusivo:';
+    'Olá, *Regina Profumi*! Gostaria de finalizar meu pedido exclusivo:';
 
   const lines: string[] = [
     header,

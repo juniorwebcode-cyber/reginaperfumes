@@ -36,7 +36,7 @@ export function LuxuryLoader({ label = 'Preparando a Coleção...' }: { label?: 
         </div>
         <img
           src={OFFICIAL_LOGO_URL}
-          alt="Regina Perfumes"
+          alt="Regina Profumi"
           referrerPolicy="no-referrer"
           className="h-14 w-auto object-contain bg-transparent mb-4"
         />

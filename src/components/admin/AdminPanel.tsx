@@ -366,7 +366,7 @@ export function AdminPanel() {
         <div>
           <div className="p-6 border-b border-white/10 flex items-center justify-between lg:block">
             <div>
-              <p className="font-serif text-xl text-[#D4AF37]">Regina Perfumes</p>
+              <p className="font-serif text-xl text-[#D4AF37]">Regina Profumi</p>
               <p className="text-[11px] text-[#A89F91] mt-0.5 truncate">{adminEmail}</p>
             </div>
           </div>
@@ -1519,7 +1519,7 @@ export function AdminPanel() {
                 Logo, Banner & Frascos Oficiais (Upload Vercel Blob / Storage)
               </h2>
               <ImageUploadField
-                label="Logo Oficial Regina Perfumes"
+                label="Logo Oficial Regina Profumi"
                 value={settingsForm.logoUrl}
                 onChange={(url) => setSettingsForm({ ...settingsForm, logoUrl: url })}
               />

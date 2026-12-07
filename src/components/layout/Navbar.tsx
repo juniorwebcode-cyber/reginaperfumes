@@ -30,11 +30,11 @@ export function Navbar() {
           type="button"
           onClick={() => handleNav('home')}
           className="flex items-center shrink-0 bg-transparent cursor-pointer focus-visible:outline-none"
-          aria-label={settings.brandTitle || 'Regina Perfumes'}
+          aria-label={settings.brandTitle || 'Regina Profumi'}
         >
           <img
             src={settings.logoUrl}
-            alt={settings.brandTitle || 'Regina Perfumes'}
+            alt={settings.brandTitle || 'Regina Profumi'}
             referrerPolicy="no-referrer"
             className="h-10 md:h-12 w-auto object-contain bg-transparent"
           />
