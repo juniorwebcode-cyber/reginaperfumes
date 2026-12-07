@@ -1,0 +1,6 @@
+{
+  "name": "Regina Perfumes",
+  "description": "Maison de alta perfumaria de luxo com fragrâncias exclusivas em frascos de 30ml, 50ml e 100ml.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

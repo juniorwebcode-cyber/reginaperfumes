@@ -1,0 +1,366 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Luxury perfume product with 30ml, 50ml, and 100ml variants",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "inspiration": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "shortDescription": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 260
+        },
+        "longDescription": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 2500
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Feminino", "Masculino", "Unissex"]
+        },
+        "price30ml": {
+          "type": "number"
+        },
+        "price50ml": {
+          "type": "number"
+        },
+        "price100ml": {
+          "type": "number"
+        },
+        "stock30ml": {
+          "type": "number"
+        },
+        "stock50ml": {
+          "type": "number"
+        },
+        "stock100ml": {
+          "type": "number"
+        },
+        "bottle30mlUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "bottle50mlUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "bottle100mlUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "batchCode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "manufactureDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "expiryDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "olfactoryNotes": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "salesCount": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "shortDescription",
+        "longDescription",
+        "category",
+        "price30ml",
+        "price50ml",
+        "price100ml",
+        "stock30ml",
+        "stock50ml",
+        "stock100ml",
+        "active"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer fragrance order with delivery address and WhatsApp dispatch",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "customerUid": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "customerPhone": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 40
+        },
+        "addressSummary": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 500
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "couponCode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "subtotal": {
+          "type": "number"
+        },
+        "discount": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Pendente", "Confirmado", "Enviado", "Entregue", "Cancelado"]
+        },
+        "itemCount": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "customerUid",
+        "customerName",
+        "customerPhone",
+        "addressSummary",
+        "subtotal",
+        "discount",
+        "total",
+        "status",
+        "itemCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "OrderItem": {
+      "title": "OrderItem",
+      "description": "Line item inside an order subcollection",
+      "type": "object",
+      "properties": {
+        "productId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "productName": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "size": {
+          "type": "string",
+          "enum": ["30ml", "50ml", "100ml"]
+        },
+        "quantity": {
+          "type": "number"
+        },
+        "unitPrice": {
+          "type": "number"
+        }
+      },
+      "required": ["productId", "productName", "size", "quantity", "unitPrice"]
+    },
+    "Coupon": {
+      "title": "Coupon",
+      "description": "Promotional discount coupon",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 64
+        },
+        "code": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "type": {
+          "type": "string",
+          "enum": ["percent", "fixed"]
+        },
+        "value": {
+          "type": "number"
+        },
+        "expiresAt": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "singleUse": {
+          "type": "boolean"
+        },
+        "usedCount": {
+          "type": "number"
+        },
+        "active": {
+          "type": "boolean"
+        }
+      },
+      "required": ["id", "code", "type", "value", "singleUse", "usedCount", "active"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Global storefront branding, WhatsApp, and social configuration",
+      "type": "object",
+      "properties": {
+        "brandTitle": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "heroTitle": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "heroSubtitle": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "whatsappNumber": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "whatsappMessageTemplate": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "logoUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "heroBannerUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "bottle30mlUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "bottle50mlUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "bottle100mlUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "instagramUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "facebookUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "tiktokUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "accentColor": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["brandTitle", "whatsappNumber", "logoUrl"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Admin role assignment document",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        }
+      },
+      "required": ["uid", "email"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Catalog of luxury fragrances with 30ml/50ml/100ml pricing and stock"
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders containing delivery details and totals"
+    },
+    "/orders/{orderId}/items/{itemId}": {
+      "schema": { "$ref": "#/entities/OrderItem" },
+      "description": "Normalized order line items subcollection"
+    },
+    "/coupons/{couponId}": {
+      "schema": { "$ref": "#/entities/Coupon" },
+      "description": "Discount coupons managed by administrators"
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Storefront configuration including logo, banners, bottles, and WhatsApp"
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin accounts"
+    }
+  }
+}
